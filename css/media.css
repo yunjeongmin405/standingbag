@@ -1,0 +1,464 @@
+@charset "utf-8";
+
+@media screen and (max-width: 1760px) {
+
+    .sec2 {
+        display: none;
+    }
+
+    .sec7 .review_wrap p {
+        font-size: 17px;
+    }
+
+    .sec7 {
+        padding: 40px 250px;
+    }
+}
+
+@media screen and (max-width: 1560px) {
+    .sec7 {
+        padding: 30px 200px;
+    }
+
+    /* section {
+        width: 1280px;
+        margin: 0 auto;
+    } */
+
+    .sec4 .product li {
+        height: 276.5px;
+    }
+
+    .sec5 .sec5wrap img {
+        display: none;
+    }
+
+    .sec5 .circle {
+        display: none;
+    }
+
+    .sec5 .sec5wrap {
+        display: block;
+    }
+
+    .sec5 .sec5wrap .map {
+        width: 90%;
+        margin: 0 auto;
+        padding-bottom: 2%;
+    }
+}
+
+
+@media screen and (max-width: 1460px) {
+    .sec7 .review_wrap p {
+        width: 90%;
+        /* 너비 제한 */
+        /* height: 3.6em; */
+        /* 3줄까지만 표시 */
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 3;
+        /* 최대 3줄까지만 표시 */
+        text-overflow: ellipsis;
+
+    }
+
+}
+
+@media screen and (max-width:1440px) {
+    .inner {
+        margin: 0 100px;
+    }
+
+    .sec3 .event .first_event img {
+        height: 150px;
+    }
+
+    .sec3 .event li {
+        height: 200px;
+    }
+}
+
+@media screen and (max-width: 1364px) {
+    .sec5 .pickit .sec5_textbox h4 {
+        font-size: 23px;
+    }
+
+}
+
+@media screen and (max-width: 1320px) {
+    .sec3 .textbox p {
+        font-size: 23px;
+        margin-left: 0px;
+    }
+
+    .sec3 .textbox h2 {
+        font-size: 60px;
+    }
+
+    .sec3 .textbox h3 {
+        font-size: 26px;
+    }
+
+}
+
+
+
+@media screen and (max-width: 1270px) {
+    .inner {
+        margin: 0 20px;
+    }
+
+    .sec5 .pickit .sec5_textbox h4 {
+        font-size: 20px;
+    }
+
+    .sec5 .pickit button {
+        position: absolute;
+        bottom: 3%;
+        left: 40%;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+
+    .header-inner {
+        justify-content: space-between;
+        padding: 0 16px;
+        height: 64px;
+        padding-right: 56px;
+        position: relative
+    }
+
+    .gnb-toggle {
+        display: flex;
+        position: absolute;
+        right: 16px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 40px;
+        height: 40px;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 5px;
+        border: 0;
+        background: transparent;
+        cursor: pointer;
+        z-index: 1200;
+    }
+
+    .gnb-toggle .bar {
+        width: 22px;
+        height: 2px;
+        background: #1e1e1e;
+        border-radius: 1px;
+    }
+
+    .gnb {
+        position: fixed;
+        left: 0;
+        right: 0;
+        top: 64px;
+        background: #fff;
+        border-top: 1px solid #eee;
+        transform: translateY(-12px);
+        opacity: 0;
+        visibility: hidden;
+        transition: .2s ease;
+        max-height: calc(100vh - 64px);
+        overflow: auto;
+        padding: 12px 16px 24px;
+        z-index: 1100;
+        height: auto;
+    }
+
+    .gnb.open {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible
+    }
+
+    .gnb>ul {
+        display: block;
+        margin: 0;
+        padding: 0
+    }
+
+    .gnb>ul>li {
+        height: auto;
+        text-align: left;
+        border-bottom: 1px solid #f4f2ff
+    }
+
+    .gnb>ul>li>a {
+        display: flex;
+        justify-content: space-between;
+        height: 48px;
+        line-height: 48px;
+        font-size: 16px;
+        padding: 0 4px;
+    }
+
+    .sub-menu {
+        position: static;
+        transform: none;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+        background: transparent;
+        padding: 4px 0 12px 12px;
+        display: none;
+        min-width: 0;
+    }
+
+    .has-sub.open-sub>.sub-menu {
+        display: block
+    }
+
+    .sec3 .textbox p {
+        font-size: 18px;
+    }
+
+    .sec3 .textbox h2 {
+        font-size: 60px;
+    }
+
+    .sec3 .textbox h3 {
+        font-size: 26px;
+    }
+
+    .sec3 .event li {
+        height: 170px;
+    }
+
+    .sec3 .event .first_event img {
+        height: 120px;
+
+    }
+
+
+    /* sec5 */
+    .sec5 .pickit .sec5_textbox {
+        display: block;
+        margin-left: 150px;
+    }
+
+    .sec5 .animate__bounceInLeft {
+        width: 210px;
+    }
+
+    /* sec6 */
+    .sec6 .sec6_box {
+        flex-direction: column;
+    }
+
+    .sec6 .sec6_box .time {
+        height: 250px;
+        flex: none;
+        display: flex;
+        padding-left: 10%;
+        align-items: center;
+        line-height: 230%;
+    }
+
+    .sec6 .sec6_box .time h4 {
+        font-size: 30px;
+
+    }
+
+    .sec6 .sec6_box .time p {
+        font-size: 20px;
+    }
+
+    .sec6 .sec6_box .usertime p {
+        font-size: 23px;
+        font-weight: 400;
+        margin-top: 20px;
+        line-height: 1.5;
+        word-wrap: break-word;
+        text-align: left;
+    }
+
+    .sec6 .sec6_box .time .usertime {
+        text-align: center;
+        padding-top: 0%;
+        padding-left: 5%;
+    }
+
+    .sec6 .sec6_box .map {
+        width: 100%;
+        height: 700px;
+        flex: none;
+    }
+
+    .sec6 .sec6_box .map h4 {
+        font-size: 30px;
+    }
+
+    .sec6 .sec6_box .map input {
+        width: 70%;
+        height: 8%;
+    }
+
+    .sec6 .sec6_box .map input::placeholder {
+        font-size: 19px;
+    }
+
+    .sec6 .sec6_box .map img {
+        top: 21.5%;
+        right: 21%;
+    }
+
+
+}
+
+@media screen and (max-width: 900px) {
+    .hero-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 16px;
+    }
+
+    .hero-left,
+    .hero-right {
+        display: contents;
+    }
+
+    .logo {
+        order: 1;
+        max-width: 160px;
+        height: auto;
+    }
+
+    .hero-visual {
+        order: 2;
+        width: 100%;
+        max-width: 720px;
+        margin: 0 auto;
+        margin-left: 0;
+    }
+
+    .main-video {
+        width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .hero-left h2 {
+        order: 3;
+        font-size: 28px;
+        margin-top: 12px;
+    }
+
+    .search-box {
+        order: 4;
+        width: min(520px, 92%);
+        margin: 0 auto;
+    }
+
+    .slogan {
+        order: 5;
+        font-size: 18px;
+        margin-top: 8px;
+    }
+
+
+    /* sec6 */
+    .sec6 .sec6_box .time {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        padding: 30px;
+    }
+
+    .sec6 .sec6_box .usertime .pfirst {
+        display: none;
+
+    }
+
+    .sec6 .sec6_box .map {
+        height: 600px;
+    }
+
+    .sec6 .sec6_box .map img {
+        top: 24%;
+        right: 2%;
+    }
+}
+
+
+
+@media screen and (max-width: 768px) {
+
+    .sec6 .sec6_box .map input {
+        width: 90%;
+        height: 12%;
+    }
+
+    .sec6 .sec6_box .map img {
+        top: 25%;
+        right: 15%;
+        width: 5%;
+    }
+
+    /* .sec6 .sec6_box {
+        flex-direction: column;
+    }
+
+    .sec6 .sec6_box .time {
+        height: 250px;
+        flex: none;
+        display: flex;
+        padding-left: 10%;
+        align-items: center;
+        line-height: 500%;
+    }
+
+    .sec6 .sec6_box .time h4 {
+        font-size: 35px;
+
+    }
+
+    .sec6 .sec6_box .time p {
+        font-size: 25px;
+    }
+
+    .sec6 .sec6_box .usertime p {
+        font-size: 25px;
+        font-weight: 400;
+        margin-top: 20px;
+        line-height: 1.5;
+        word-wrap: break-word;
+        text-align: left;
+    }
+
+    .sec6 .sec6_box .time .usertime {
+        text-align: center;
+        padding-top: 0%;
+        padding-left: 10%;
+    }
+
+    .sec6 .sec6_box .map {
+        width: 100%;
+        height: 700px;
+        flex: none;
+    }
+
+    .sec6 .sec6_box .map h4 {
+        font-size: 35px;
+    }
+
+    .sec6 .sec6_box .map input {
+        width: 70%;
+        height: 10%;
+    }
+
+    .sec6 .sec6_box .map input::placeholder {
+        font-size: 20px;
+    } */
+}
